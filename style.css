@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000;
+}
+
+#machine{
+    position:relative;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    background:#000;
+}
+
+#videoPlayer{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    background:#000;
+}
+
+/* START */
+
+#startButton{
+    position:absolute;
+    left:50%;
+    bottom:3%;
+    transform:translateX(-50%);
+    width:320px;
+    height:100px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+    z-index:100;
+}
+
+/* LEVER */
+
+#leverButton{
+
+    display:none;
+
+    position:absolute;
+
+    left:50%;      /* was 72% */
+    top:14%;
+
+    width:23%;     /* was 28% */
+    height:74%;
+
+    background:transparent;
+
+    border:none;
+    cursor:pointer;
+
+    z-index:9999;
+
+}
+
+/* QR */
+
+#qrButton{
+    display:none;
+    position:absolute;
+    left:20%;
+    top:12%;
+    width:60%;
+    height:65%;
+    z-index:100;
+}
